@@ -2,7 +2,7 @@
 
 I'm a web developer working mostly in **JavaScript**. I build storefronts on **Salesforce Commerce Cloud** (PWA Kit and SFRA), and apps with **React / Next.js** and **Node.js / Express**.
 
-Away from the keyboard I'm a sloppy guitar player, a fan of games with a good story, and an occasional book reader.
+Away from the keyboard I'm a sloppy guitar player, a fan of games with a good story, and an occasional book reader. Father of one.
 
 ## Projects
 
